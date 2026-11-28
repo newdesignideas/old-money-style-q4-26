@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Reeded glass photo</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+/*
+Font: 		Anglecia Pro Txt
+Style: 		Italic
+URL: 		https://youworkforthem.com/font/T5015/anglecia-pro-text
+Foundry: 	Mint Type
+Foundry: 	https://youworkforthem.com/designer/414/mint-type
+Copyright:	Copyright (c) 2014 by Andriy Konstantynov. All rights reserved.
+Version: 	18
+Created:	April 13, 2026
+License: 	https://www.youworkforthem.com/font-license 
+License: 	The WebFont(s) listed in this document must follow the YouWorkForThem
+			WebFont license rules. All other parties are strictly restricted 
+			from using the WebFonts(s) listed without a purchased license. 
+			All details above must always remain unaltered and visible in your CSS.
+*/
+@font-face{font-family:'Anglecia Text';src:url('/_blob/20794b253797d64f0e44cc88e54cb964') format('woff2');font-style:italic;font-weight:400;font-display:swap}
+body{margin:0}
+</style>
+</helmet>
+<figure style="margin: 0; position: relative; width: 100%; height: {{h}}; overflow: hidden; background: #E4E3E0; color: #F2F1EF">
+<img src="{{src}}" alt="{{alt}}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block">
+<sc-for list="{{ reeds }}" as="r" hint-placeholder-count="8">
+<div aria-hidden="true" style="{{ r.box }}">
+<img src="{{src}}" alt="" class="oms-reed" style="{{ r.img }}">
+<div style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,.26) 0%, rgba(255,255,255,.14) 42%, rgba(255,255,255,0) 64%, rgba(0,0,0,.3) 100%)"></div>
+</div>
+</sc-for>
+<sc-if value="{{ hasLabel }}" hint-placeholder-val="{{ true }}">
+<figcaption style="position: absolute; left: 16px; bottom: 14px; right: 16px; font-family: 'Anglecia Text', Georgia, serif; font-style: italic; font-size: 13px; line-height: 18px; color: #F2F1EF; text-shadow: 0 0 8px rgba(13,14,15,.9)">{{label}}</figcaption>
+</sc-if>
+</figure>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"src":{"editor":"text","default":"/_blob/2ac4c2a61dbbc6a349b8001044740477"},"alt":{"editor":"text","default":""},"label":{"editor":"text","default":""},"h":{"editor":"text","default":"480px"},"from":{"editor":"int","default":9,"min":0,"max":16},"to":{"editor":"int","default":15,"min":0,"max":16},"delay":{"editor":"int","default":0,"min":0,"max":3000,"unit":"ms"},"$preview":{"width":640,"height":480}}'>
+class Component extends DCLogic {
+renderVals() {
+const N = 16;
+const from = Number(this.props.from ?? 9), to = Number(this.props.to ?? 15);
+const base = Number(this.props.delay ?? 0);
+const reeds = [];
+for (let i = from; i < to; i++) {
+const k = i - from;
+const shift = ((k % 3) - 1) * 0.7;
+const origin = ((i + 0.5) / N) * 100;
+reeds.push({
+box: 'position: absolute; top: 0; bottom: 0; left: ' + (i * 100 / N) + '%; width: ' + (100 / N) + '%; overflow: hidden',
+img: 'position: absolute; top: 0; height: 100%; left: ' + (-i * 100) + '%; width: ' + (N * 100) + '%; max-width: none; object-fit: cover; filter: blur(.4px); transform-origin: ' + origin + '% 50%; transform: translateX(' + shift + '%) scaleX(1.55); --d: ' + k + '; --b: ' + base + 'ms'
+});
+}
+const label = this.props.label ?? '';
+return {
+src: this.props.src ?? '/_blob/2ac4c2a61dbbc6a349b8001044740477',
+alt: this.props.alt ?? '',
+h: this.props.h ?? '480px',
+label,
+hasLabel: label.length > 0,
+reeds
+};
+}
+}
+</script>
+</body>
+</html>

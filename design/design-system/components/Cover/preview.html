@@ -1,0 +1,57 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Old Money Style</title>
+<style>
+  html, body { margin:0; height:100%; }
+  body { background:var(--surface); color:var(--ink); font-family:var(--font-text); overflow:hidden; }
+  .cover { position:relative; height:288px; overflow:hidden; }
+  .art { position:absolute; top:0; left:480px; width:480px; height:288px; overflow:hidden; }
+  .art svg { display:block; width:480px; height:288px; }
+  .blk { fill:var(--black); }
+  .gra { fill:var(--graphite); }
+  .snk { fill:var(--surface-sunk); }
+  .mut { fill:var(--ink-muted); }
+  .reed { fill:var(--graphite); }
+  .rule { stroke:var(--line); stroke-width:1; fill:none; }
+  .sq { rx:var(--radius-none); }
+  .words { position:absolute; left:var(--space-8); bottom:var(--space-8); max-width:440px; }
+  .name { margin:0; font-family:var(--font-display); font-size:88px; line-height:.95; font-weight:400; letter-spacing:.01em; color:var(--ink); }
+  .name i { font-style:italic; }
+  .tag { margin:var(--space-2) 0 0 4px; font-size:14px; line-height:20px; color:var(--ink-muted); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 288" width="480" height="288">
+<!--
+  blocks      black 200x304 bled off top and bottom (the brand's rich black, largest) . surface-sunk 128x192 . graphite 120x232 bled off the right . ink-muted 64x8 once . about 35% of 960x288
+  arrangement one tall black slab with two satellites, offset downward like the staggered grid, space-8 gutters
+  pattern     literal motif, reeded glass ("a panel of reeded glass laid over part of the image"): eight graphite reeds cut into the black slab, 16 wide at a 24 pitch, even, never tightening
+  scales      sides in space-2 multiples; gutters space-8; reed pitch space-2 x3; every corner radius-none
+-->
+<rect class="blk sq" x="0" y="-8" width="200" height="304" rx="0"/>
+<rect class="reed sq" x="16" y="64" width="16" height="200" rx="0"/>
+<rect class="reed sq" x="40" y="64" width="16" height="200" rx="0"/>
+<rect class="reed sq" x="64" y="64" width="16" height="200" rx="0"/>
+<rect class="reed sq" x="88" y="64" width="16" height="200" rx="0"/>
+<rect class="reed sq" x="112" y="64" width="16" height="200" rx="0"/>
+<rect class="reed sq" x="136" y="64" width="16" height="200" rx="0"/>
+<rect class="reed sq" x="160" y="64" width="16" height="200" rx="0"/>
+<rect class="reed sq" x="184" y="64" width="16" height="200" rx="0"/>
+<rect class="snk sq" x="232" y="64" width="128" height="192" rx="0"/>
+<rect class="mut sq" x="232" y="40" width="64" height="8" rx="0"/>
+<rect class="gra sq" x="392" y="32" width="120" height="264" rx="0"/>
+<line class="rule" x1="200" y1="272" x2="392" y2="272"/>
+</svg>
+</div>
+<div class="words">
+<h1 class="name">Old Money<br><i>Style</i></h1>
+<p class="tag">Quiet, assured, and never in a hurry.</p>
+</div>
+</div>
+</body>
+</html>

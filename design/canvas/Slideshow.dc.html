@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Slideshow</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+/*
+Font: 		Anglecia Pro Dsp
+Style: 		Regular
+URL: 		https://youworkforthem.com/font/T5017/anglecia-pro-display
+Foundry: 	Mint Type
+Foundry: 	https://youworkforthem.com/designer/414/mint-type
+Copyright:	Copyright (c) 2014 by Andriy Konstantynov. All rights reserved.
+Version: 	18
+Created:	April 13, 2026
+License: 	https://www.youworkforthem.com/font-license 
+License: 	The WebFont(s) listed in this document must follow the YouWorkForThem
+			WebFont license rules. All other parties are strictly restricted 
+			from using the WebFonts(s) listed without a purchased license. 
+			All details above must always remain unaltered and visible in your CSS.
+*/
+@font-face{font-family:'Anglecia Display';src:url('/_blob/0a216279de58fac2b7d01c69f4befcdb') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+/*
+Font: 		Anglecia Pro Dsp
+Style: 		Italic
+URL: 		https://youworkforthem.com/font/T5017/anglecia-pro-display
+Foundry: 	Mint Type
+Foundry: 	https://youworkforthem.com/designer/414/mint-type
+Copyright:	Copyright (c) 2014 by Andriy Konstantynov. All rights reserved.
+Version: 	18
+Created:	April 13, 2026
+License: 	https://www.youworkforthem.com/font-license 
+License: 	The WebFont(s) listed in this document must follow the YouWorkForThem
+			WebFont license rules. All other parties are strictly restricted 
+			from using the WebFonts(s) listed without a purchased license. 
+			All details above must always remain unaltered and visible in your CSS.
+*/
+@font-face{font-family:'Anglecia Display';src:url('/_blob/c61a18c5d365c1ca404848c6805af096') format('woff2');font-weight:400;font-style:italic;font-display:swap}
+/*
+Font: 		Anglecia Pro Txt
+Style: 		Regular
+URL: 		https://youworkforthem.com/font/T5015/anglecia-pro-text
+Foundry: 	Mint Type
+Foundry: 	https://youworkforthem.com/designer/414/mint-type
+Copyright:	Copyright (c) 2014 by Andriy Konstantynov. All rights reserved.
+Version: 	18
+Created:	April 13, 2026
+License: 	https://www.youworkforthem.com/font-license 
+License: 	The WebFont(s) listed in this document must follow the YouWorkForThem
+			WebFont license rules. All other parties are strictly restricted 
+			from using the WebFonts(s) listed without a purchased license. 
+			All details above must always remain unaltered and visible in your CSS.
+*/
+@font-face{font-family:'Anglecia Text';src:url('/_blob/53d0970a4a9dc970a08dea288926251c') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+/*
+Font: 		Anglecia Pro Txt
+Style: 		Italic
+URL: 		https://youworkforthem.com/font/T5015/anglecia-pro-text
+Foundry: 	Mint Type
+Foundry: 	https://youworkforthem.com/designer/414/mint-type
+Copyright:	Copyright (c) 2014 by Andriy Konstantynov. All rights reserved.
+Version: 	18
+Created:	April 13, 2026
+License: 	https://www.youworkforthem.com/font-license 
+License: 	The WebFont(s) listed in this document must follow the YouWorkForThem
+			WebFont license rules. All other parties are strictly restricted 
+			from using the WebFonts(s) listed without a purchased license. 
+			All details above must always remain unaltered and visible in your CSS.
+*/
+@font-face{font-family:'Anglecia Text';src:url('/_blob/20794b253797d64f0e44cc88e54cb964') format('woff2');font-weight:400;font-style:italic;font-display:swap}
+body{margin:0}
+</style>
+</helmet>
+<section aria-roledescription="carousel" aria-label="{{heading}}" style="font-family: 'Anglecia Text', Georgia, serif; color: {{fg}}; background: {{bg}}; padding: {{pad}}">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px 48px">
+<h2 style="margin: 0; font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: clamp(40px, 5vw, 72px); line-height: 1">{{heading}} <i style="color: {{accent}}">{{italic}}</i></h2>
+<div style="display: flex; align-items: center; gap: 16px">
+<span aria-live="polite" style="font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: 20px; color: {{muted}}; min-width: 84px; text-align: right">{{counter}}</span>
+<button type="button" onClick="{{prev}}" aria-label="Previous slide" style="width: 52px; height: 52px; border: 1px solid {{fg}}; background: transparent; color: {{fg}}; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<button type="button" onClick="{{next}}" aria-label="Next slide" style="width: 52px; height: 52px; border: 1px solid {{fg}}; background: transparent; color: {{fg}}; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+</div>
+<div ref="{{setTrack}}" onScroll="{{onScroll}}" tabindex="0" aria-label="Slides, scroll sideways" style="display: flex; gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-top: 48px; padding-bottom: 4px; overscroll-behavior-x: contain">
+<sc-if value="{{isCards}}" hint-placeholder-val="{{true}}">
+<sc-for list="{{slides}}" as="s" hint-placeholder-count="4">
+<a href="{{s.href}}" aria-roledescription="slide" aria-label="{{s.label}}" style="flex: 0 0 min(400px, 84%); scroll-snap-align: start; text-decoration: none; color: inherit; display: block">
+<div style="height: 500px; overflow: hidden; background: #E4E3E0"><img src="{{s.img}}" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+<p style="margin: 20px 0 0; font-size: 14px; font-style: italic; color: {{muted}}">{{s.meta}}</p>
+<h3 style="margin: 8px 0 0; font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: 30px; line-height: 36px">{{s.title}}</h3>
+<p style="margin: 8px 0 0; font-size: 16px; line-height: 26px; color: {{soft}}">{{s.text}}</p>
+</a>
+</sc-for>
+</sc-if>
+<sc-if value="{{isFull}}" hint-placeholder-val="{{false}}">
+<sc-for list="{{slides}}" as="s" hint-placeholder-count="3">
+<a href="{{s.href}}" aria-roledescription="slide" aria-label="{{s.label}}" style="flex: 0 0 100%; scroll-snap-align: start; position: relative; height: 640px; overflow: hidden; text-decoration: none; color: #F2F1EF; display: block; background: #0D0E0F">
+<img src="{{s.img}}" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<div style="position: absolute; inset: 0; background: linear-gradient(0deg, rgba(13,14,15,.82) 0%, rgba(13,14,15,.2) 60%, rgba(13,14,15,0) 100%)"></div>
+<div style="position: absolute; left: 6%; right: 6%; bottom: 56px; max-width: 620px">
+<p style="margin: 0; font-size: 14px; font-style: italic; color: #A9BCC0">{{s.meta}}</p>
+<h3 style="margin: 12px 0 0; font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: clamp(40px, 5vw, 72px); line-height: 1">{{s.title}}</h3>
+<p style="margin: 16px 0 0; font-size: 18px; line-height: 30px; color: #C9C9C6">{{s.text}}</p>
+</div>
+</a>
+</sc-for>
+</sc-if>
+</div>
+<div aria-hidden="true" style="height: 1px; background: {{line}}; margin-top: 32px; position: relative"><div style="{{bar}}"></div></div>
+</section>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"slides": {"editor": null}, "variant": {"editor": "enum", "options": ["cards", "full"], "default": "cards"}, "dark": {"editor": "boolean", "default": false}, "heading": {"editor": "text", "default": "The pieces,"}, "italic": {"editor": "text", "default": "one by one"}, "$preview": {"width": 1280, "height": 760}}'>
+class Component extends DCLogic {
+constructor(p) { super(p); this.state = { i: 0 }; this.el = null; }
+step() { const el = this.el; if (!el || !el.firstElementChild) return el ? el.clientWidth : 0; return el.firstElementChild.getBoundingClientRect().width + 24; }
+renderVals() {
+const slides = this.props.slides ?? [{"img": "/_blob/ee51bc49218bdd4095017064bf030ef2", "meta": "01 \u00b7 Tailoring", "title": "The navy blazer", "text": "Hopsack or serge, natural shoulders, horn buttons.", "href": "#"}, {"img": "/_blob/dc51420a6841e41aceb6bef1f1349076", "meta": "02 \u00b7 Knitwear", "title": "The Shetland crewneck", "text": "Brushed wool that looks better every year.", "href": "#"}, {"img": "/_blob/5a7b8c3412c016111107742baedae463", "meta": "03 \u00b7 Shirts", "title": "The oxford button-down", "text": "Heavy cloth, an unlined collar that rolls.", "href": "#"}, {"img": "/_blob/e4ed97295551c0ad5335772fd95c4270", "meta": "04 \u00b7 Shoes", "title": "The penny loafer", "text": "Brown or burgundy, resoled rather than replaced.", "href": "#"}, {"img": "/_blob/61be071e14520bcfa5843ee36da5e876", "meta": "05 \u00b7 Summer", "title": "The linen shirt", "text": "A little loose, never ironed flat.", "href": "#"}, {"img": "/_blob/2ac4c2a61dbbc6a349b8001044740477", "meta": "06 \u00b7 Outerwear", "title": "The waxed jacket", "text": "Rewax once a year and it outlasts you.", "href": "#"}];
+const variant = this.props.variant ?? 'cards';
+const dark = this.props.dark === true || this.props.dark === 'true';
+const n = slides.length, i = this.state.i;
+const pad = (x) => String(x).padStart(2, '0');
+const go = (d) => { if (this.el) this.el.scrollBy({ left: d * this.step(), behavior: 'smooth' }); };
+return {
+heading: this.props.heading ?? 'The pieces,', italic: this.props.italic ?? 'one by one',
+fg: dark ? '#F2F1EF' : '#0D0E0F', bg: dark ? '#0D0E0F' : 'transparent', pad: dark ? '96px 6%' : '0',
+muted: dark ? '#9FA1A3' : '#5D5F61', soft: dark ? '#C9C9C6' : '#2A2C2E', accent: dark ? '#8DAAAD' : '#384A51', line: dark ? '#2C2F32' : '#CFCECB',
+setTrack: (el) => { this.el = el; },
+onScroll: () => { const w = this.step(); if (!w) return; const k = Math.max(0, Math.min(n - 1, Math.round(this.el.scrollLeft / w))); if (k !== this.state.i) this.setState({ i: k }); },
+prev: () => go(-1), next: () => go(1),
+counter: pad(i + 1) + ' / ' + pad(n),
+bar: 'position: absolute; left: 0; top: -1px; height: 3px; background: ' + (dark ? '#8DAAAD' : '#0D0E0F') + '; width: ' + ((i + 1) / n * 100) + '%; transition: width .6s cubic-bezier(.22,1,.36,1)',
+isCards: variant !== 'full', isFull: variant === 'full',
+slides: slides.map((s, k) => Object.assign({ href: '#' }, s, { label: (k + 1) + ' of ' + n + ': ' + s.title }))
+};
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Your account, Old Money Style</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+/*
+Font: 		Anglecia Pro Dsp
+Style: 		Regular
+URL: 		https://youworkforthem.com/font/T5017/anglecia-pro-display
+Foundry: 	Mint Type
+Foundry: 	https://youworkforthem.com/designer/414/mint-type
+Copyright:	Copyright (c) 2014 by Andriy Konstantynov. All rights reserved.
+Version: 	18
+Created:	April 13, 2026
+License: 	https://www.youworkforthem.com/font-license 
+License: 	The WebFont(s) listed in this document must follow the YouWorkForThem
+			WebFont license rules. All other parties are strictly restricted 
+			from using the WebFonts(s) listed without a purchased license. 
+			All details above must always remain unaltered and visible in your CSS.
+*/
+@font-face{font-family:'Anglecia Display';src:url('/_blob/0a216279de58fac2b7d01c69f4befcdb') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+/*
+Font: 		Anglecia Pro Dsp
+Style: 		Italic
+URL: 		https://youworkforthem.com/font/T5017/anglecia-pro-display
+Foundry: 	Mint Type
+Foundry: 	https://youworkforthem.com/designer/414/mint-type
+Copyright:	Copyright (c) 2014 by Andriy Konstantynov. All rights reserved.
+Version: 	18
+Created:	April 13, 2026
+License: 	https://www.youworkforthem.com/font-license 
+License: 	The WebFont(s) listed in this document must follow the YouWorkForThem
+			WebFont license rules. All other parties are strictly restricted 
+			from using the WebFonts(s) listed without a purchased license. 
+			All details above must always remain unaltered and visible in your CSS.
+*/
+@font-face{font-family:'Anglecia Display';src:url('/_blob/c61a18c5d365c1ca404848c6805af096') format('woff2');font-weight:400;font-style:italic;font-display:swap}
+/*
+Font: 		Anglecia Pro Txt
+Style: 		Regular
+URL: 		https://youworkforthem.com/font/T5015/anglecia-pro-text
+Foundry: 	Mint Type
+Foundry: 	https://youworkforthem.com/designer/414/mint-type
+Copyright:	Copyright (c) 2014 by Andriy Konstantynov. All rights reserved.
+Version: 	18
+Created:	April 13, 2026
+License: 	https://www.youworkforthem.com/font-license 
+License: 	The WebFont(s) listed in this document must follow the YouWorkForThem
+			WebFont license rules. All other parties are strictly restricted 
+			from using the WebFonts(s) listed without a purchased license. 
+			All details above must always remain unaltered and visible in your CSS.
+*/
+@font-face{font-family:'Anglecia Text';src:url('/_blob/53d0970a4a9dc970a08dea288926251c') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+/*
+Font: 		Anglecia Pro Txt
+Style: 		Italic
+URL: 		https://youworkforthem.com/font/T5015/anglecia-pro-text
+Foundry: 	Mint Type
+Foundry: 	https://youworkforthem.com/designer/414/mint-type
+Copyright:	Copyright (c) 2014 by Andriy Konstantynov. All rights reserved.
+Version: 	18
+Created:	April 13, 2026
+License: 	https://www.youworkforthem.com/font-license 
+License: 	The WebFont(s) listed in this document must follow the YouWorkForThem
+			WebFont license rules. All other parties are strictly restricted 
+			from using the WebFonts(s) listed without a purchased license. 
+			All details above must always remain unaltered and visible in your CSS.
+*/
+@font-face{font-family:'Anglecia Text';src:url('/_blob/20794b253797d64f0e44cc88e54cb964') format('woff2');font-weight:400;font-style:italic;font-display:swap}
+body{margin:0;background:#F2F1EF}
+a{color:#0D0E0F}a:hover{color:#384A51}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:1px solid currentColor;outline-offset:3px}
+.bg-waves{background:#0D0E0F url('/_blob/2ac4c2a61dbbc6a349b8001044740477') center 60%/cover}
+.bg-mist{background:#0D0E0F url('/_blob/ee51bc49218bdd4095017064bf030ef2') center 70%/cover}
+.bg-dunes{background:#E4E3E0 url('/_blob/dc51420a6841e41aceb6bef1f1349076') center 75%/cover}
+.bg-gdansk{background:#0D0E0F url('/_blob/dc2bb734ce9eed9c573331415ea01606') center 40%/cover}
+.bg-sea{background:#263344 url('/_blob/0dc9656a6701dc847469e44ba4593a8d') center 45%/cover}
+@keyframes omsRise{from{opacity:0;transform:translateY(24px)}}
+@keyframes omsReed{from{transform:translateX(0) scaleX(1)}}
+.rv{animation:omsRise 1.1s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--d,0)*90ms)}
+.oms-reed{animation:omsReed 1.6s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--b,0ms) + var(--d,0)*40ms)}
+.sc .rv,.sc .oms-reed{animation-timeline:view();animation-range:entry 0% cover 28%;animation-delay:0s}
+@media (prefers-reduced-motion:reduce){.rv,.oms-reed{animation:none}}
+.bg-gull{background:#A9BCC0 url('/_blob/5a7b8c3412c016111107742baedae463') center/cover}
+.bg-path{background:#263344 url('/_blob/61be071e14520bcfa5843ee36da5e876') center 60%/cover}
+.bg-boulders{background:#E4E3E0 url('/_blob/e4ed97295551c0ad5335772fd95c4270') center 70%/cover}
+</style>
+</helmet>
+<div class="{{rootClass}}" style="font-family: 'Anglecia Text', Georgia, serif; color: #0D0E0F; background: #F2F1EF; font-size: 17px; line-height: 32px; overflow-x: hidden">
+<header style="border-bottom: 1px solid #CFCECB; background: #F2F1EF">
+<div style="max-width: 1360px; margin: 0 auto; padding: 28px 80px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: center; gap: 16px">
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 6px 28px; font-size: 14px; letter-spacing: .06em"><a href="#" style="text-decoration: none">Men</a><a href="#" style="text-decoration: none">Women</a><a href="Brands.dc.html" style="text-decoration: none">Brands</a><a href="Journal.dc.html" style="text-decoration: none">Guides</a></nav>
+<a href="Main.dc.html" style="justify-self: center; font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: 32px; line-height: 38px; text-decoration: none; white-space: nowrap">Old Money <i>Style</i></a>
+<div style="justify-self: end; display: flex; gap: 4px; align-items: center">
+<a href="Search.dc.html" aria-label="Search" style="position: relative; width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; color: #0D0E0F; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></a>
+<a href="Account.dc.html" aria-label="Account" style="position: relative; width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; color: #0D0E0F; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></a>
+<a href="Wishlist.dc.html" aria-label="Wishlist, {{wishCount}} saved" style="position: relative; width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; color: #0D0E0F; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg><span style="position: absolute; top: 4px; right: 2px; min-width: 16px; height: 16px; padding: 0 4px; border-radius: 999px; background: #263344; color: #F2F1EF; font-size: 10px; line-height: 16px; text-align: center; box-sizing: border-box">{{wishCount}}</span></a>
+<a href="Cart.dc.html" aria-label="Bag, {{bagCount}} items" style="position: relative; width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; color: #0D0E0F; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span style="position: absolute; top: 4px; right: 2px; min-width: 16px; height: 16px; padding: 0 4px; border-radius: 999px; background: #263344; color: #F2F1EF; font-size: 10px; line-height: 16px; text-align: center; box-sizing: border-box">{{bagCount}}</span></a>
+</div>
+</div>
+</header>
+<sc-if value="{{signedOut}}" hint-placeholder-val="{{false}}">
+<section class="bg-dunes" style="position: relative"><div style="position: absolute; inset: 0; background: rgba(242,241,239,.84)"></div>
+<div style="position: relative; max-width: 560px; margin: 0 auto; padding: 200px 40px 200px; text-align: center">
+<h1 style="margin: 0; font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: clamp(56px, 7vw, 104px); line-height: .94; letter-spacing: -.01em"><span class="rv" style="--d: 0; display: inline">Sign</span> <i class="rv" style="--d: 1; display: inline-block; color: #384A51">in</i></h1>
+<p style="margin: 28px 0 0; color: #2A2C2E">No password. Enter your email and we will send you a link that signs you in.</p>
+<form style="margin-top: 40px; text-align: left; display: flex; flex-direction: column; gap: 16px"><div style="flex: 1 1 100%; min-width: 0"><label for="acc-email" style="display: block; font-size: 14px; margin-bottom: 6px">Email address</label><input id="acc-email" type="email" placeholder="you@example.com" autocomplete="email" style="width: 100%; height: 52px; padding: 0 16px; border: 1px solid #0D0E0F; border-radius: 0; background: #FAFAF9; color: #0D0E0F; font: inherit; font-size: 16px; box-sizing: border-box"></div><button type="button" onClick="{{signIn}}" style="display: block; width: 100%; height: 60px; border: 0; background: #0D0E0F; color: #F2F1EF; font: inherit; font-size: 16px; letter-spacing: .04em; cursor: pointer; text-align: center; line-height: 60px; text-decoration: none">Email me a sign-in link</button></form>
+<p style="margin: 24px 0 0; font-size: 14px; color: #5D5F61">New here? The same link creates your account.</p>
+</div></section>
+</sc-if>
+<sc-if value="{{signedIn}}" hint-placeholder-val="{{true}}">
+<section style="max-width: 1360px; margin: 0 auto; padding: 120px 80px 0; display: flex; flex-wrap: wrap; gap: 32px; justify-content: space-between; align-items: flex-end">
+<h1 style="margin: 0; font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: clamp(56px, 7vw, 104px); line-height: .94; letter-spacing: -.01em"><span class="rv" style="--d: 0; display: inline">Good evening,</span> <i class="rv" style="--d: 1; display: inline-block; color: #384A51">[First name]</i></h1>
+<button type="button" onClick="{{signOut}}" style="border: 0; background: transparent; font: inherit; font-size: 15px; text-decoration: underline; text-underline-offset: 4px; cursor: pointer">Sign out</button>
+</section>
+<section style="max-width: 1360px; margin: 0 auto; padding: 80px 80px 0; display: flex; flex-wrap: wrap; gap: 48px 96px; align-items: flex-start">
+<nav aria-label="Account" style="flex: 0 1 260px; min-width: 0; border-bottom: 1px solid #CFCECB"><sc-for list="{{tabs}}" as="t" hint-placeholder-count="6"><button type="button" onClick="{{t.pick}}" aria-current="{{t.current}}" style="{{t.style}}">{{t.l}}</button></sc-for></nav>
+<div style="flex: 1 1 560px; min-width: 0">
+<sc-if value="{{isOverview}}" hint-placeholder-val="{{true}}"><div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 1 1 260px; background: #263344; color: #F2F1EF; padding: 36px"><p style="margin: 0; font-size: 14px; font-style: italic; color: #A9BCC0">Latest order</p><p style="margin: 8px 0 0; font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: 30px">On its way</p><p style="margin: 8px 0 0; color: #C4CEDA; font-size: 15px">[OMS-10482] · arriving in 3 to 5 working days</p><a href="Track.dc.html" style="display: inline-block; margin-top: 20px; color: #F2F1EF">Track it</a></div>
+<div style="flex: 1 1 260px; background: #FAFAF9; border-top: 1px solid #0D0E0F; padding: 36px"><p style="margin: 0; font-size: 14px; font-style: italic; color: #5D5F61">Wishlist</p><p style="margin: 8px 0 0; font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: 30px">4 pieces saved</p><p style="margin: 8px 0 0; font-size: 15px; color: #2A2C2E">One price drop since last week.</p><a href="Wishlist.dc.html" style="display: inline-block; margin-top: 20px">Open wishlist</a></div>
+<div style="flex: 1 1 260px; background: #FAFAF9; border-top: 1px solid #0D0E0F; padding: 36px"><p style="margin: 0; font-size: 14px; font-style: italic; color: #5D5F61">My sizes</p><p style="margin: 8px 0 0; font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: 30px">Saved</p><p style="margin: 8px 0 0; font-size: 15px; color: #2A2C2E">We use these to pre-select sizes for you.</p><a href="SizeGuide.dc.html" style="display: inline-block; margin-top: 20px">Size guide</a></div>
+</div></sc-if>
+<sc-if value="{{isOrders}}" hint-placeholder-val="{{false}}"><h2 style="margin: 0; font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: 40px">Orders</h2><ul style="list-style: none; margin: 24px 0 0; padding: 0; border-bottom: 1px solid #CFCECB"><li style="display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 24px; align-items: center; padding: 22px 0; border-top: 1px solid #CFCECB"><span><span style="display: block; font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: 22px">[OMS-10482]</span><span style="display: block; font-size: 14px; font-style: italic; color: #5D5F61">28 November 2026 · 3 pieces</span></span><span style="font-size: 14px; padding: 6px 12px; background: #263344; color: #F2F1EF">On its way</span><a href="Track.dc.html" style="font-size: 15px">Track</a></li><li style="display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 24px; align-items: center; padding: 22px 0; border-top: 1px solid #CFCECB"><span><span style="display: block; font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: 22px">[OMS-10311]</span><span style="display: block; font-size: 14px; font-style: italic; color: #5D5F61">2 October 2026 · 1 piece</span></span><span style="font-size: 14px; padding: 6px 12px; background: #E4E3E0; color: #0D0E0F">Delivered</span><a href="Returns.dc.html" style="font-size: 15px">Return an item</a></li><li style="display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 24px; align-items: center; padding: 22px 0; border-top: 1px solid #CFCECB"><span><span style="display: block; font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: 22px">[OMS-10107]</span><span style="display: block; font-size: 14px; font-style: italic; color: #5D5F61">14 August 2026 · 2 pieces</span></span><span style="font-size: 14px; padding: 6px 12px; background: #E4E3E0; color: #0D0E0F">Returned</span><a href="#" style="font-size: 15px">View</a></li></ul></sc-if>
+<sc-if value="{{isWish}}" hint-placeholder-val="{{false}}"><h2 style="margin: 0; font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: 40px">Wishlist</h2><p style="margin: 16px 0 0">4 pieces saved. <a href="Wishlist.dc.html">Open the full wishlist</a>.</p></sc-if>
+<sc-if value="{{isAddr}}" hint-placeholder-val="{{false}}"><h2 style="margin: 0; font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: 40px">Addresses</h2><div style="display: flex; flex-wrap: wrap; gap: 24px; margin-top: 24px"><div style="flex: 1 1 260px; border: 1px solid #0D0E0F; padding: 28px"><p style="margin: 0; font-size: 14px; font-style: italic; color: #5D5F61">Default delivery</p><p style="margin: 8px 0 0">[Name]<br>[Street address]<br>[City, State ZIP]</p><p style="margin: 16px 0 0; display: flex; gap: 20px; font-size: 15px"><a href="#">Edit</a><a href="#">Remove</a></p></div><button type="button" style="flex: 1 1 260px; min-height: 180px; border: 1px dashed #5D5F61; background: transparent; font: inherit; cursor: pointer">Add an address</button></div></sc-if>
+<sc-if value="{{isSizes}}" hint-placeholder-val="{{false}}"><h2 style="margin: 0; font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: 40px">My sizes</h2><ul style="list-style: none; margin: 24px 0 0; padding: 0; border-bottom: 1px solid #CFCECB"><li style="display: flex; justify-content: space-between; padding: 16px 0; border-top: 1px solid #CFCECB"><span>Knitwear</span><span style="font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: 22px">M</span></li><li style="display: flex; justify-content: space-between; padding: 16px 0; border-top: 1px solid #CFCECB"><span>Shirt collar</span><span style="font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: 22px">15.5</span></li><li style="display: flex; justify-content: space-between; padding: 16px 0; border-top: 1px solid #CFCECB"><span>Trousers</span><span style="font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: 22px">32 waist, 32 leg</span></li><li style="display: flex; justify-content: space-between; padding: 16px 0; border-top: 1px solid #CFCECB"><span>Shoes</span><span style="font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: 22px">US 9 / UK 8</span></li></ul></sc-if>
+<sc-if value="{{isLetters}}" hint-placeholder-val="{{false}}"><h2 style="margin: 0; font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: 40px">Email preferences</h2><div style="margin-top: 24px; border-bottom: 1px solid #CFCECB"><label style="display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; border-top: 1px solid #CFCECB; cursor: pointer"><span><span style="display: block">The Sunday letter</span><span style="display: block; font-size: 14px; font-style: italic; color: #5D5F61">One email a week</span></span><input type="checkbox" checked style="width: 20px; height: 20px; accent-color: #263344"></label><label style="display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; border-top: 1px solid #CFCECB; cursor: pointer"><span><span style="display: block">Price drops on my wishlist</span><span style="display: block; font-size: 14px; font-style: italic; color: #5D5F61">Only when something you saved gets cheaper</span></span><input type="checkbox" checked style="width: 20px; height: 20px; accent-color: #263344"></label><label style="display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; border-top: 1px solid #CFCECB; cursor: pointer"><span><span style="display: block">New own label pieces</span><span style="display: block; font-size: 14px; font-style: italic; color: #5D5F61">A few times a year</span></span><input type="checkbox" style="width: 20px; height: 20px; accent-color: #263344"></label><label style="display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; border-top: 1px solid #CFCECB; cursor: pointer"><span><span style="display: block">Order updates</span><span style="display: block; font-size: 14px; font-style: italic; color: #5D5F61">Always on while an order is open</span></span><input type="checkbox" checked style="width: 20px; height: 20px; accent-color: #263344"></label></div></sc-if>
+</div>
+</section>
+</sc-if><section style="border-top: 1px solid #CFCECB; margin-top: 200px">
+<div style="max-width: 1360px; margin: 0 auto; padding: 56px 80px; display: flex; flex-wrap: wrap; gap: 32px 64px; justify-content: space-between">
+<div style="flex: 1 1 220px; display: flex; gap: 14px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#384A51" stroke-width="1.25" stroke-linecap="square" aria-hidden="true"><path d="M3 6h11v10H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg><p style="margin: 0; font-size: 15px; line-height: 24px"><a href="Shipping.dc.html">Free delivery over $250</a><br><i style="color: #5D5F61">[Sample threshold]</i></p></div>
+<div style="flex: 1 1 220px; display: flex; gap: 14px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#384A51" stroke-width="1.25" stroke-linecap="square" aria-hidden="true"><path d="M9 7L4 12l5 5"/><path d="M4 12h11a5 5 0 0 1 0 10h-3"/></svg><p style="margin: 0; font-size: 15px; line-height: 24px"><a href="Returns.dc.html">30 day returns</a><br><i style="color: #5D5F61">Own label pieces</i></p></div>
+<div style="flex: 1 1 220px; display: flex; gap: 14px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#384A51" stroke-width="1.25" stroke-linecap="square" aria-hidden="true"><rect x="5" y="11" width="14" height="10"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><p style="margin: 0; font-size: 15px; line-height: 24px">Secure checkout<br><i style="color: #5D5F61">Card, Apple Pay, Google Pay</i></p></div>
+<div style="flex: 1 1 220px; display: flex; gap: 14px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#384A51" stroke-width="1.25" stroke-linecap="square" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><p style="margin: 0; font-size: 15px; line-height: 24px"><a href="Help.dc.html">Help and contact</a><br><i style="color: #5D5F61">Replies within one working day</i></p></div>
+</div>
+</section><footer style="background: #0D0E0F; color: #F2F1EF; margin-top: 240px; overflow: hidden">
+<div style="max-width: 1360px; margin: 0 auto; padding: 140px 80px 0">
+<div style="display: flex; flex-wrap: wrap; gap: 32px 64px; justify-content: space-between">
+<p style="flex: 1 1 320px; margin: 0; max-width: 420px; font-size: 16px; line-height: 26px; color: #C9C9C6">An independent guide to heritage dressing. We earn a commission on some links. It never changes what we recommend.</p>
+<nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 12px 40px; font-size: 16px">
+<a href="About.dc.html" style="color: #F2F1EF">About</a><a href="About.dc.html#how" style="color: #F2F1EF">How we choose</a><a href="Terms.dc.html#how-we-make-money" style="color: #F2F1EF">Affiliate disclosure</a><a href="Privacy.dc.html" style="color: #F2F1EF">Privacy</a><a href="Terms.dc.html" style="color: #F2F1EF">Terms</a>
+</nav>
+</div>
+<p aria-hidden="true" style="margin: 120px 0 0; font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: clamp(72px, 13vw, 190px); line-height: .78; letter-spacing: -.02em; white-space: nowrap">Old Money <i style="color: #8DAAAD">Style</i></p>
+</div>
+<p style="margin: 0; padding: 28px 80px 36px; text-align: center; font-size: 13px; letter-spacing: .04em; color: #9FA1A3; border-top: 1px solid #2C2F32">© 2026 Veebidisainer OÜ · oldmoney.style</p>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2000}}'>
+class Component extends DCLogic {
+constructor(p) { super(p); this.state = { scroll: false, signed: true, tab: 'overview' }; }
+componentDidMount() {
+try {
+const el = document.scrollingElement || document.documentElement;
+if (el.scrollHeight > window.innerHeight + 200 && window.CSS && CSS.supports('animation-timeline: view()')) this.setState({ scroll: true });
+} catch (e) {}
+}
+
+renderVals() {
+const vals = (() => { const st = this.state;
+const tabs = [['overview', 'Overview'], ['orders', 'Orders'], ['wishlist', 'Wishlist'], ['addresses', 'Addresses'], ['sizes', 'My sizes'], ['letters', 'Email preferences']];
+const on = 'display: block; width: 100%; text-align: left; padding: 14px 0; border: 0; border-top: 1px solid #CFCECB; background: transparent; font: inherit; font-size: 17px; font-style: italic; color: #263344; cursor: pointer';
+const off = 'display: block; width: 100%; text-align: left; padding: 14px 0; border: 0; border-top: 1px solid #CFCECB; background: transparent; font: inherit; font-size: 17px; color: #0D0E0F; cursor: pointer';
+return { signedIn: st.signed, signedOut: !st.signed, signIn: () => this.setState({ signed: true }), signOut: () => this.setState({ signed: false }),
+tabs: tabs.map(([k, l]) => ({ l, style: st.tab === k ? on : off, current: st.tab === k ? 'page' : 'false', pick: () => this.setState({ tab: k }) })),
+isOverview: st.tab === 'overview', isOrders: st.tab === 'orders', isWish: st.tab === 'wishlist', isAddr: st.tab === 'addresses', isSizes: st.tab === 'sizes', isLetters: st.tab === 'letters' }; })();
+vals.bagCount = vals.bagCount ?? 3; vals.wishCount = vals.wishCount ?? 4;
+return Object.assign({ rootClass: this.state.scroll ? 'sc' : '' }, typeof vals === 'undefined' ? {} : vals);
+}
+}
+</script>
+</body>
+</html>

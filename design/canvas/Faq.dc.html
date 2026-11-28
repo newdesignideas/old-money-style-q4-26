@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FAQ</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+/*
+Font: 		Anglecia Pro Dsp
+Style: 		Regular
+URL: 		https://youworkforthem.com/font/T5017/anglecia-pro-display
+Foundry: 	Mint Type
+Foundry: 	https://youworkforthem.com/designer/414/mint-type
+Copyright:	Copyright (c) 2014 by Andriy Konstantynov. All rights reserved.
+Version: 	18
+Created:	April 13, 2026
+License: 	https://www.youworkforthem.com/font-license 
+License: 	The WebFont(s) listed in this document must follow the YouWorkForThem
+			WebFont license rules. All other parties are strictly restricted 
+			from using the WebFonts(s) listed without a purchased license. 
+			All details above must always remain unaltered and visible in your CSS.
+*/
+@font-face{font-family:'Anglecia Display';src:url('/_blob/0a216279de58fac2b7d01c69f4befcdb') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+/*
+Font: 		Anglecia Pro Dsp
+Style: 		Italic
+URL: 		https://youworkforthem.com/font/T5017/anglecia-pro-display
+Foundry: 	Mint Type
+Foundry: 	https://youworkforthem.com/designer/414/mint-type
+Copyright:	Copyright (c) 2014 by Andriy Konstantynov. All rights reserved.
+Version: 	18
+Created:	April 13, 2026
+License: 	https://www.youworkforthem.com/font-license 
+License: 	The WebFont(s) listed in this document must follow the YouWorkForThem
+			WebFont license rules. All other parties are strictly restricted 
+			from using the WebFonts(s) listed without a purchased license. 
+			All details above must always remain unaltered and visible in your CSS.
+*/
+@font-face{font-family:'Anglecia Display';src:url('/_blob/c61a18c5d365c1ca404848c6805af096') format('woff2');font-weight:400;font-style:italic;font-display:swap}
+/*
+Font: 		Anglecia Pro Txt
+Style: 		Regular
+URL: 		https://youworkforthem.com/font/T5015/anglecia-pro-text
+Foundry: 	Mint Type
+Foundry: 	https://youworkforthem.com/designer/414/mint-type
+Copyright:	Copyright (c) 2014 by Andriy Konstantynov. All rights reserved.
+Version: 	18
+Created:	April 13, 2026
+License: 	https://www.youworkforthem.com/font-license 
+License: 	The WebFont(s) listed in this document must follow the YouWorkForThem
+			WebFont license rules. All other parties are strictly restricted 
+			from using the WebFonts(s) listed without a purchased license. 
+			All details above must always remain unaltered and visible in your CSS.
+*/
+@font-face{font-family:'Anglecia Text';src:url('/_blob/53d0970a4a9dc970a08dea288926251c') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+/*
+Font: 		Anglecia Pro Txt
+Style: 		Italic
+URL: 		https://youworkforthem.com/font/T5015/anglecia-pro-text
+Foundry: 	Mint Type
+Foundry: 	https://youworkforthem.com/designer/414/mint-type
+Copyright:	Copyright (c) 2014 by Andriy Konstantynov. All rights reserved.
+Version: 	18
+Created:	April 13, 2026
+License: 	https://www.youworkforthem.com/font-license 
+License: 	The WebFont(s) listed in this document must follow the YouWorkForThem
+			WebFont license rules. All other parties are strictly restricted 
+			from using the WebFonts(s) listed without a purchased license. 
+			All details above must always remain unaltered and visible in your CSS.
+*/
+@font-face{font-family:'Anglecia Text';src:url('/_blob/20794b253797d64f0e44cc88e54cb964') format('woff2');font-weight:400;font-style:italic;font-display:swap}
+body{margin:0}
+</style>
+</helmet>
+<section style="font-family: 'Anglecia Text', Georgia, serif; color: {{fg}}; font-size: 17px; line-height: 30px; display: flex; flex-wrap: wrap; gap: 48px 96px; align-items: flex-start">
+<div style="flex: 4 1 300px; min-width: 0">
+<h2 style="margin: 0; font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: clamp(44px, 5vw, 72px); line-height: 1">{{heading}} <i style="color: {{accent}}">{{italic}}</i></h2>
+<p style="margin: 24px 0 0; color: {{soft}}; max-width: 360px">{{intro}}</p>
+</div>
+<div style="flex: 7 1 520px; min-width: 0; border-bottom: 1px solid {{line}}">
+<sc-for list="{{items}}" as="f" hint-placeholder-count="5">
+<div style="border-top: 1px solid {{line}}">
+<h3 style="margin: 0"><button type="button" onClick="{{f.toggle}}" aria-expanded="{{f.expanded}}" style="width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 26px 0; border: 0; background: transparent; color: inherit; font: inherit; cursor: pointer; text-align: left">
+<span style="font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: 26px; line-height: 34px">{{f.q}}</span>
+<span aria-hidden="true" style="position: relative; flex: 0 0 20px; height: 20px; transition: transform .5s cubic-bezier(.22,1,.36,1); {{f.icon}}"><span style="position: absolute; left: 0; right: 0; top: 10px; height: 1px; background: currentColor"></span><span style="position: absolute; top: 0; bottom: 0; left: 10px; width: 1px; background: currentColor"></span></span>
+</button></h3>
+<div style="display: grid; transition: grid-template-rows .7s cubic-bezier(.22,1,.36,1); {{f.rows}}"><div style="overflow: hidden; min-height: 0"><p style="margin: 0; padding: 0 64px 28px 0; color: {{soft}}">{{f.a}}</p></div></div>
+</div>
+</sc-for>
+</div>
+</section>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"items": {"editor": null}, "dark": {"editor": "boolean", "default": false}, "heading": {"editor": "text", "default": "Questions,"}, "italic": {"editor": "text", "default": "answered"}, "intro": {"editor": "text", "default": "Anything else, write to us at [hello@oldmoney.style]."}, "$preview": {"width": 1280, "height": 760}}'>
+class Component extends DCLogic {
+constructor(p) { super(p); this.state = { open: { 0: true } }; }
+renderVals() {
+const items = this.props.items ?? [{"q": "Is the checklist really free?", "a": "Yes. You get it by joining the Sunday letter, and you can unsubscribe with one click whenever you like."}, {"q": "Do I have to buy everything on it?", "a": "No. Most readers already own half of it. The checklist helps you see the gaps, so you buy three good things instead of ten average ones."}, {"q": "Why three budgets?", "a": "Good taste is not a price bracket. For every piece we name a sensible first buy, a step up, and an investment that lasts decades."}, {"q": "Do you sell the clothes?", "a": "No. We recommend pieces and link to the retailers who sell them. Some links earn us a commission, which never decides what we recommend."}, {"q": "Is it for men or women?", "a": "Both. The checklist has a menswear page and a womenswear page, built on the same principles."}];
+const dark = this.props.dark === true || this.props.dark === 'true';
+const o = this.state.open;
+return {
+heading: this.props.heading ?? 'Questions,', italic: this.props.italic ?? 'answered', intro: this.props.intro ?? 'Anything else, write to us at [hello@oldmoney.style].',
+fg: dark ? '#F2F1EF' : '#0D0E0F', soft: dark ? '#C9C9C6' : '#2A2C2E', accent: dark ? '#8DAAAD' : '#384A51', line: dark ? 'rgba(242,241,239,.24)' : '#CFCECB',
+items: items.map((f, i) => ({ q: f.q, a: f.a, expanded: o[i] ? 'true' : 'false', rows: 'grid-template-rows: ' + (o[i] ? '1fr' : '0fr'), icon: o[i] ? 'transform: rotate(45deg)' : '',
+toggle: () => this.setState({ open: Object.assign({}, o, { [i]: !o[i] }) }) }))
+};
+}
+}
+</script>
+</body>
+</html>

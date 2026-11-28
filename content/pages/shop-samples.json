@@ -1,0 +1,64 @@
+{
+ "sample_bag": [
+  {
+   "id": "shet",
+   "name": "The Shetland crewneck",
+   "opt": "Navy \u00b7 Size M",
+   "price": 185,
+   "label": "Old Money Style"
+  },
+  {
+   "id": "oxf",
+   "name": "The oxford button-down",
+   "opt": "White \u00b7 Collar 15.5",
+   "price": 120,
+   "label": "Old Money Style"
+  },
+  {
+   "id": "tie",
+   "name": "The grenadine tie",
+   "opt": "Navy \u00b7 One size",
+   "price": 95,
+   "label": "Old Money Style"
+  }
+ ],
+ "wishlist": [
+  {
+   "id": "w1",
+   "name": "The Shetland crewneck",
+   "brand": "Old Money Style",
+   "opt": "Navy",
+   "price": "$185.00",
+   "own": true,
+   "note": ""
+  },
+  {
+   "id": "w2",
+   "name": "Weejuns Larson penny loafer",
+   "brand": "G.H. Bass",
+   "opt": "Burgundy",
+   "price": "[PRICE] at [RETAILER]",
+   "own": false,
+   "note": "Price dropped since you saved it"
+  },
+  {
+   "id": "w3",
+   "name": "Bedale waxed jacket",
+   "brand": "Barbour",
+   "opt": "Olive",
+   "price": "[PRICE] at [RETAILER]",
+   "own": false,
+   "note": ""
+  },
+  {
+   "id": "w4",
+   "name": "The grenadine tie",
+   "brand": "Old Money Style",
+   "opt": "Navy",
+   "price": "$95.00",
+   "own": true,
+   "note": "Back in stock"
+  }
+ ],
+ "free_delivery_threshold_sample": 250
+}

@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Returns and exchanges, Old Money Style</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+/*
+Font: 		Anglecia Pro Dsp
+Style: 		Regular
+URL: 		https://youworkforthem.com/font/T5017/anglecia-pro-display
+Foundry: 	Mint Type
+Foundry: 	https://youworkforthem.com/designer/414/mint-type
+Copyright:	Copyright (c) 2014 by Andriy Konstantynov. All rights reserved.
+Version: 	18
+Created:	April 13, 2026
+License: 	https://www.youworkforthem.com/font-license 
+License: 	The WebFont(s) listed in this document must follow the YouWorkForThem
+			WebFont license rules. All other parties are strictly restricted 
+			from using the WebFonts(s) listed without a purchased license. 
+			All details above must always remain unaltered and visible in your CSS.
+*/
+@font-face{font-family:'Anglecia Display';src:url('/_blob/0a216279de58fac2b7d01c69f4befcdb') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+/*
+Font: 		Anglecia Pro Dsp
+Style: 		Italic
+URL: 		https://youworkforthem.com/font/T5017/anglecia-pro-display
+Foundry: 	Mint Type
+Foundry: 	https://youworkforthem.com/designer/414/mint-type
+Copyright:	Copyright (c) 2014 by Andriy Konstantynov. All rights reserved.
+Version: 	18
+Created:	April 13, 2026
+License: 	https://www.youworkforthem.com/font-license 
+License: 	The WebFont(s) listed in this document must follow the YouWorkForThem
+			WebFont license rules. All other parties are strictly restricted 
+			from using the WebFonts(s) listed without a purchased license. 
+			All details above must always remain unaltered and visible in your CSS.
+*/
+@font-face{font-family:'Anglecia Display';src:url('/_blob/c61a18c5d365c1ca404848c6805af096') format('woff2');font-weight:400;font-style:italic;font-display:swap}
+/*
+Font: 		Anglecia Pro Txt
+Style: 		Regular
+URL: 		https://youworkforthem.com/font/T5015/anglecia-pro-text
+Foundry: 	Mint Type
+Foundry: 	https://youworkforthem.com/designer/414/mint-type
+Copyright:	Copyright (c) 2014 by Andriy Konstantynov. All rights reserved.
+Version: 	18
+Created:	April 13, 2026
+License: 	https://www.youworkforthem.com/font-license 
+License: 	The WebFont(s) listed in this document must follow the YouWorkForThem
+			WebFont license rules. All other parties are strictly restricted 
+			from using the WebFonts(s) listed without a purchased license. 
+			All details above must always remain unaltered and visible in your CSS.
+*/
+@font-face{font-family:'Anglecia Text';src:url('/_blob/53d0970a4a9dc970a08dea288926251c') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+/*
+Font: 		Anglecia Pro Txt
+Style: 		Italic
+URL: 		https://youworkforthem.com/font/T5015/anglecia-pro-text
+Foundry: 	Mint Type
+Foundry: 	https://youworkforthem.com/designer/414/mint-type
+Copyright:	Copyright (c) 2014 by Andriy Konstantynov. All rights reserved.
+Version: 	18
+Created:	April 13, 2026
+License: 	https://www.youworkforthem.com/font-license 
+License: 	The WebFont(s) listed in this document must follow the YouWorkForThem
+			WebFont license rules. All other parties are strictly restricted 
+			from using the WebFonts(s) listed without a purchased license. 
+			All details above must always remain unaltered and visible in your CSS.
+*/
+@font-face{font-family:'Anglecia Text';src:url('/_blob/20794b253797d64f0e44cc88e54cb964') format('woff2');font-weight:400;font-style:italic;font-display:swap}
+body{margin:0;background:#F2F1EF}
+a{color:#0D0E0F}a:hover{color:#384A51}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:1px solid currentColor;outline-offset:3px}
+.bg-waves{background:#0D0E0F url('/_blob/2ac4c2a61dbbc6a349b8001044740477') center 60%/cover}
+.bg-mist{background:#0D0E0F url('/_blob/ee51bc49218bdd4095017064bf030ef2') center 70%/cover}
+.bg-dunes{background:#E4E3E0 url('/_blob/dc51420a6841e41aceb6bef1f1349076') center 75%/cover}
+.bg-gdansk{background:#0D0E0F url('/_blob/dc2bb734ce9eed9c573331415ea01606') center 40%/cover}
+.bg-sea{background:#263344 url('/_blob/0dc9656a6701dc847469e44ba4593a8d') center 45%/cover}
+@keyframes omsRise{from{opacity:0;transform:translateY(24px)}}
+@keyframes omsReed{from{transform:translateX(0) scaleX(1)}}
+.rv{animation:omsRise 1.1s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--d,0)*90ms)}
+.oms-reed{animation:omsReed 1.6s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--b,0ms) + var(--d,0)*40ms)}
+.sc .rv,.sc .oms-reed{animation-timeline:view();animation-range:entry 0% cover 28%;animation-delay:0s}
+@media (prefers-reduced-motion:reduce){.rv,.oms-reed{animation:none}}
+.bg-gull{background:#A9BCC0 url('/_blob/5a7b8c3412c016111107742baedae463') center/cover}
+.bg-path{background:#263344 url('/_blob/61be071e14520bcfa5843ee36da5e876') center 60%/cover}
+.bg-boulders{background:#E4E3E0 url('/_blob/e4ed97295551c0ad5335772fd95c4270') center 70%/cover}
+</style>
+</helmet>
+<div class="{{rootClass}}" style="font-family: 'Anglecia Text', Georgia, serif; color: #0D0E0F; background: #F2F1EF; font-size: 17px; line-height: 32px; overflow-x: hidden">
+<header style="border-bottom: 1px solid #CFCECB; background: #F2F1EF">
+<div style="max-width: 1360px; margin: 0 auto; padding: 28px 80px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: center; gap: 16px">
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 6px 28px; font-size: 14px; letter-spacing: .06em"><a href="#" style="text-decoration: none">Men</a><a href="#" style="text-decoration: none">Women</a><a href="Brands.dc.html" style="text-decoration: none">Brands</a><a href="Journal.dc.html" style="text-decoration: none">Guides</a></nav>
+<a href="Main.dc.html" style="justify-self: center; font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: 32px; line-height: 38px; text-decoration: none; white-space: nowrap">Old Money <i>Style</i></a>
+<div style="justify-self: end; display: flex; gap: 4px; align-items: center">
+<a href="Search.dc.html" aria-label="Search" style="position: relative; width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; color: #0D0E0F; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></a>
+<a href="Account.dc.html" aria-label="Account" style="position: relative; width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; color: #0D0E0F; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></a>
+<a href="Wishlist.dc.html" aria-label="Wishlist, {{wishCount}} saved" style="position: relative; width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; color: #0D0E0F; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg><span style="position: absolute; top: 4px; right: 2px; min-width: 16px; height: 16px; padding: 0 4px; border-radius: 999px; background: #263344; color: #F2F1EF; font-size: 10px; line-height: 16px; text-align: center; box-sizing: border-box">{{wishCount}}</span></a>
+<a href="Cart.dc.html" aria-label="Bag, {{bagCount}} items" style="position: relative; width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; color: #0D0E0F; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span style="position: absolute; top: 4px; right: 2px; min-width: 16px; height: 16px; padding: 0 4px; border-radius: 999px; background: #263344; color: #F2F1EF; font-size: 10px; line-height: 16px; text-align: center; box-sizing: border-box">{{bagCount}}</span></a>
+</div>
+</div>
+</header>
+<section style="max-width: 1360px; margin: 0 auto; padding: 120px 80px 0">
+<h1 style="margin: 0; font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: clamp(56px, 7vw, 104px); line-height: .94; letter-spacing: -.01em"><span class="rv" style="--d: 0; display: inline">Returns</span> <i class="rv" style="--d: 1; display: inline-block; color: #384A51">and exchanges</i></h1>
+<p style="margin: 28px 0 0; max-width: 620px; color: #2A2C2E">Simple, free and quick for our own label. Pieces bought from other retailers through our links go back to that retailer, under their policy.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 0 48px; margin-top: 64px; align-items: flex-start"><div class="rv" style="--d: 0; flex: 1 1 220px; min-width: 0; border-top: 1px solid #0D0E0F; padding-top: 22px; margin-top: 0px"><p style="margin: 0; font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: 34px; line-height: 40px">30 days</p><p style="margin: 10px 0 0; font-size: 15px; line-height: 25px; color: #2A2C2E">Return own label pieces within 30 days of delivery, unworn and with tags.</p></div><div class="rv" style="--d: 1; flex: 1 1 220px; min-width: 0; border-top: 1px solid #0D0E0F; padding-top: 22px; margin-top: 48px"><p style="margin: 0; font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: 34px; line-height: 40px">Free in the US</p><p style="margin: 10px 0 0; font-size: 15px; line-height: 25px; color: #2A2C2E">Drop-off returns are free. Door collection costs [PRICE].</p></div><div class="rv" style="--d: 2; flex: 1 1 220px; min-width: 0; border-top: 1px solid #0D0E0F; padding-top: 22px; margin-top: 16px"><p style="margin: 0; font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: 34px; line-height: 40px">Refunds in 5 days</p><p style="margin: 10px 0 0; font-size: 15px; line-height: 25px; color: #2A2C2E">We refund to your original payment within 5 working days of receiving the parcel.</p></div><div class="rv" style="--d: 3; flex: 1 1 220px; min-width: 0; border-top: 1px solid #0D0E0F; padding-top: 22px; margin-top: 64px"><p style="margin: 0; font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: 34px; line-height: 40px">Exchanges</p><p style="margin: 10px 0 0; font-size: 15px; line-height: 25px; color: #2A2C2E">Need another size? Choose an exchange and we send it as soon as the return is scanned.</p></div></div>
+</section>
+<section style="max-width: 900px; margin: 0 auto; padding: 200px 40px 0">
+<div style="background: #FAFAF9; border-top: 1px solid #0D0E0F; padding: 56px 56px 64px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px"><h2 style="margin: 0; font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: 40px">Start a <i style="color: #384A51">return</i></h2><span style="font-size: 14px; font-style: italic; color: #5D5F61">{{stepLabel}}</span></div>
+<div aria-hidden="true" style="height: 3px; background: #CFCECB; margin-top: 20px"><div style="{{progress}}"></div></div>
+<sc-if value="{{step1}}" hint-placeholder-val="{{true}}"><form style="display: flex; flex-wrap: wrap; gap: 20px; margin-top: 36px"><div style="flex: 1 1 220px; min-width: 0"><label for="ret-order" style="display: block; font-size: 14px; margin-bottom: 6px">Order number</label><input id="ret-order" type="text" placeholder="OMS-10482" style="width: 100%; height: 52px; padding: 0 16px; border: 1px solid #0D0E0F; border-radius: 0; background: #FAFAF9; color: #0D0E0F; font: inherit; font-size: 16px; box-sizing: border-box"></div><div style="flex: 1 1 220px; min-width: 0"><label for="ret-email" style="display: block; font-size: 14px; margin-bottom: 6px">Email address</label><input id="ret-email" type="email" placeholder="you@example.com" autocomplete="email" style="width: 100%; height: 52px; padding: 0 16px; border: 1px solid #0D0E0F; border-radius: 0; background: #FAFAF9; color: #0D0E0F; font: inherit; font-size: 16px; box-sizing: border-box"></div><button type="button" onClick="{{find}}" style="display: block; width: 100%; height: 60px; border: 0; background: #0D0E0F; color: #F2F1EF; font: inherit; font-size: 16px; letter-spacing: .04em; cursor: pointer; text-align: center; line-height: 60px; text-decoration: none">Find my order</button></form></sc-if>
+<sc-if value="{{step2}}" hint-placeholder-val="{{false}}"><div style="margin-top: 36px"><p style="margin: 0">Which pieces are you returning?</p>
+<sc-for list="{{items}}" as="i" hint-placeholder-count="3"><div style="padding: 18px 0; border-top: 1px solid #CFCECB"><label for="{{i.id}}" style="display: flex; gap: 16px; align-items: center; cursor: pointer"><input id="{{i.id}}" type="checkbox" checked="{{i.checked}}" onChange="{{i.toggle}}" style="width: 20px; height: 20px; accent-color: #263344"><div style="flex: 0 0 56px; width: 56px; height: 72px; background: #E4E3E0; border: 1px solid #CFCECB; display: flex; align-items: flex-end; padding: 6px; box-sizing: border-box"><span style="font-size: 10px; line-height: 12px; font-style: italic; color: #5D5F61"></span></div><span><span style="display: block; font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: 22px">{{i.name}}</span><span style="display: block; font-size: 14px; font-style: italic; color: #5D5F61">{{i.opt}}</span></span></label>
+<sc-if value="{{i.checked}}" hint-placeholder-val="{{false}}"><div style="display: flex; flex-wrap: wrap; gap: 12px; margin: 14px 0 0 36px"><label style="flex: 1 1 200px"><span style="display: block; font-size: 14px; margin-bottom: 6px">Reason</span><select style="width: 100%; height: 52px; padding: 0 16px; border: 1px solid #0D0E0F; border-radius: 0; background: #FAFAF9; color: #0D0E0F; font: inherit; font-size: 16px; box-sizing: border-box; height: 48px"><sc-for list="{{reasons}}" as="r" hint-placeholder-count="5"><option>{{r.r}}</option></sc-for></select></label><label style="flex: 1 1 200px"><span style="display: block; font-size: 14px; margin-bottom: 6px">I would like</span><select style="width: 100%; height: 52px; padding: 0 16px; border: 1px solid #0D0E0F; border-radius: 0; background: #FAFAF9; color: #0D0E0F; font: inherit; font-size: 16px; box-sizing: border-box; height: 48px"><option>A refund</option><option>An exchange for another size</option></select></label></div></sc-if>
+</div></sc-for>
+<fieldset style="border: 0; padding: 0; margin: 28px 0 0; display: flex; flex-direction: column; gap: 10px"><legend style="margin-bottom: 10px">How will you send it?</legend><sc-for list="{{methods}}" as="m" hint-placeholder-count="2"><label for="{{m.id}}" style="{{m.style}}"><input id="{{m.id}}" type="radio" name="rmethod" checked="{{m.checked}}" onChange="{{m.pick}}" style="width: 20px; height: 20px; accent-color: #263344"><span><span style="display: block">{{m.name}}</span><span style="display: block; font-size: 14px; font-style: italic; color: #5D5F61">{{m.note}}</span></span></label></sc-for></fieldset>
+<button type="button" onClick="{{next}}" style="display: block; width: 100%; height: 60px; border: 0; background: #0D0E0F; color: #F2F1EF; font: inherit; font-size: 16px; letter-spacing: .04em; cursor: pointer; text-align: center; line-height: 60px; text-decoration: none; margin-top: 28px">Confirm return</button></div></sc-if>
+<sc-if value="{{step3}}" hint-placeholder-val="{{false}}"><div style="margin-top: 40px; text-align: center"><p style="margin: 0; display: inline-flex; width: 56px; height: 56px; border-radius: 999px; border: 1px solid #0D0E0F; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="square" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></p><p style="margin: 20px 0 0; font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: 34px">Your return is booked.</p><p style="margin: 12px auto 0; max-width: 440px; color: #2A2C2E">We have emailed you a QR code. Show it at any carrier drop-off point within 14 days. No printing needed.</p><button type="button" onClick="{{restart}}" style="margin-top: 24px; border: 0; background: transparent; font: inherit; text-decoration: underline; text-underline-offset: 4px; cursor: pointer">Start another return</button></div></sc-if>
+</div>
+</section>
+<section style="max-width: 1360px; margin: 0 auto; padding: 200px 80px 0">
+<dc-import name="Faq" items="{{retFaq}}" heading="Returns," italic="answered" intro="Anything else, write to us at [hello@oldmoney.style]." hint-size="100%,700px"></dc-import>
+</section><section style="border-top: 1px solid #CFCECB; margin-top: 200px">
+<div style="max-width: 1360px; margin: 0 auto; padding: 56px 80px; display: flex; flex-wrap: wrap; gap: 32px 64px; justify-content: space-between">
+<div style="flex: 1 1 220px; display: flex; gap: 14px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#384A51" stroke-width="1.25" stroke-linecap="square" aria-hidden="true"><path d="M3 6h11v10H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg><p style="margin: 0; font-size: 15px; line-height: 24px"><a href="Shipping.dc.html">Free delivery over $250</a><br><i style="color: #5D5F61">[Sample threshold]</i></p></div>
+<div style="flex: 1 1 220px; display: flex; gap: 14px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#384A51" stroke-width="1.25" stroke-linecap="square" aria-hidden="true"><path d="M9 7L4 12l5 5"/><path d="M4 12h11a5 5 0 0 1 0 10h-3"/></svg><p style="margin: 0; font-size: 15px; line-height: 24px"><a href="Returns.dc.html">30 day returns</a><br><i style="color: #5D5F61">Own label pieces</i></p></div>
+<div style="flex: 1 1 220px; display: flex; gap: 14px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#384A51" stroke-width="1.25" stroke-linecap="square" aria-hidden="true"><rect x="5" y="11" width="14" height="10"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><p style="margin: 0; font-size: 15px; line-height: 24px">Secure checkout<br><i style="color: #5D5F61">Card, Apple Pay, Google Pay</i></p></div>
+<div style="flex: 1 1 220px; display: flex; gap: 14px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#384A51" stroke-width="1.25" stroke-linecap="square" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><p style="margin: 0; font-size: 15px; line-height: 24px"><a href="Help.dc.html">Help and contact</a><br><i style="color: #5D5F61">Replies within one working day</i></p></div>
+</div>
+</section><footer style="background: #0D0E0F; color: #F2F1EF; margin-top: 240px; overflow: hidden">
+<div style="max-width: 1360px; margin: 0 auto; padding: 140px 80px 0">
+<div style="display: flex; flex-wrap: wrap; gap: 32px 64px; justify-content: space-between">
+<p style="flex: 1 1 320px; margin: 0; max-width: 420px; font-size: 16px; line-height: 26px; color: #C9C9C6">An independent guide to heritage dressing. We earn a commission on some links. It never changes what we recommend.</p>
+<nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 12px 40px; font-size: 16px">
+<a href="About.dc.html" style="color: #F2F1EF">About</a><a href="About.dc.html#how" style="color: #F2F1EF">How we choose</a><a href="Terms.dc.html#how-we-make-money" style="color: #F2F1EF">Affiliate disclosure</a><a href="Privacy.dc.html" style="color: #F2F1EF">Privacy</a><a href="Terms.dc.html" style="color: #F2F1EF">Terms</a>
+</nav>
+</div>
+<p aria-hidden="true" style="margin: 120px 0 0; font-family: 'Anglecia Display', Georgia, serif; font-weight: 400; font-size: clamp(72px, 13vw, 190px); line-height: .78; letter-spacing: -.02em; white-space: nowrap">Old Money <i style="color: #8DAAAD">Style</i></p>
+</div>
+<p style="margin: 0; padding: 28px 80px 36px; text-align: center; font-size: 13px; letter-spacing: .04em; color: #9FA1A3; border-top: 1px solid #2C2F32">© 2026 Veebidisainer OÜ · oldmoney.style</p>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3200}}'>
+class Component extends DCLogic {
+constructor(p) { super(p); this.state = { scroll: false, step: 1, pick: { shet: true }, method: 'drop' }; }
+componentDidMount() {
+try {
+const el = document.scrollingElement || document.documentElement;
+if (el.scrollHeight > window.innerHeight + 200 && window.CSS && CSS.supports('animation-timeline: view()')) this.setState({ scroll: true });
+} catch (e) {}
+}
+
+renderVals() {
+const vals = (() => { const S = [{"id": "shet", "name": "The Shetland crewneck", "opt": "Navy \u00b7 Size M", "price": 185, "label": "Old Money Style"}, {"id": "oxf", "name": "The oxford button-down", "opt": "White \u00b7 Collar 15.5", "price": 120, "label": "Old Money Style"}, {"id": "tie", "name": "The grenadine tie", "opt": "Navy \u00b7 One size", "price": 95, "label": "Old Money Style"}];
+const st = this.state; const go = (n) => () => this.setState({ step: n });
+const reasons = ['Too small', 'Too big', 'Not as described', 'Changed my mind', 'Arrived damaged'];
+return { retFaq: [{"q": "Can I return something I bought from another retailer through your link?", "a": "Yes, but with that retailer, not with us. Their returns policy applies. Find the order in your email from them."}, {"q": "Can I return a worn item?", "a": "We can only accept own label pieces that are unworn, unwashed and with their tags. If something has a fault, write to us and we will make it right."}, {"q": "When will I get my refund?", "a": "Within 5 working days of the parcel reaching us. Your bank may take a few more days to show it."}, {"q": "Do you offer exchanges?", "a": "Yes. Choose an exchange when you start the return, and we send the new size as soon as the return is scanned by the carrier."}], step1: st.step === 1, step2: st.step === 2, step3: st.step === 3, find: go(2), next: go(3), restart: go(1),
+items: S.map((s) => ({ id: 'ret-' + s.id, name: s.name, opt: s.opt, checked: !!st.pick[s.id], toggle: () => this.setState({ pick: Object.assign({}, st.pick, { [s.id]: !st.pick[s.id] }) }) })),
+reasons: reasons.map((r) => ({ r })),
+methods: [['drop', 'Drop off at a carrier point', 'Free, print-free QR code'], ['pickup', 'Collection from your door', '[PRICE], choose a day']].map((m) => ({ id: 'm-' + m[0], name: m[1], note: m[2], checked: st.method === m[0], pick: () => this.setState({ method: m[0] }), style: 'display: flex; gap: 14px; align-items: center; padding: 18px; border: 1px solid ' + (st.method === m[0] ? '#0D0E0F' : '#CFCECB') + '; cursor: pointer' })),
+progress: 'height: 100%; background: #263344; transition: width .6s; width: ' + (st.step / 3 * 100) + '%', stepLabel: 'Step ' + st.step + ' of 3' }; })();
+vals.bagCount = vals.bagCount ?? 3; vals.wishCount = vals.wishCount ?? 4;
+return Object.assign({ rootClass: this.state.scroll ? 'sc' : '' }, typeof vals === 'undefined' ? {} : vals);
+}
+}
+</script>
+</body>
+</html>
