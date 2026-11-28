@@ -15,6 +15,8 @@ This repository holds everything made so far: the page designs, the design syste
 | `content/` | Page copy as Markdown and JSON: legal pages, guides, brands, journal, search sections (`geo.json`), shop samples. The build should read from here. |
 | `docs/` | Decisions, content plan, SEO and AI-answer spec. |
 | `research/` | The original keyword exports and planning documents. |
+| `agent/` | The agent layer: public API spec, MCP tool definitions, product feed sample, UCP profile template, llms.txt and robots.txt. See `docs/agentic-commerce.md`. |
+| `supabase/` | Database migrations: catalog, offers, guides, clicks and agent queries, with row level security. |
 | `scripts/` | Python scripts that generated the canvas artboards from `content/`. Paths inside point at the original workspace and need adjusting before reuse. |
 
 ## Pages designed

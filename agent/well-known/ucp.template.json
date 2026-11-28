@@ -1,0 +1,34 @@
+{
+  "_status": "TEMPLATE. Publish at https://oldmoney.style/.well-known/ucp only when the own label sells. Check field names and versions against the current spec at ucp.dev and Google's UCP profile guide before publishing. Serve with Content-Type application/json and Access-Control-Allow-Origin *, no authentication.",
+  "ucp": {
+    "version": "2026-04-08",
+    "services": {
+      "dev.ucp.shopping": [
+        {
+          "version": "2026-04-08",
+          "spec": "https://ucp.dev/2026-04-08/specification/overview",
+          "mcp": { "endpoint": "https://oldmoney.style/ucp/mcp" },
+          "rest": { "endpoint": "https://oldmoney.style/ucp/v1" }
+        }
+      ]
+    },
+    "capabilities": {
+      "dev.ucp.shopping.catalog.search": [{ "version": "2026-04-08" }],
+      "dev.ucp.shopping.catalog.lookup": [{ "version": "2026-04-08" }],
+      "dev.ucp.shopping.cart": [{ "version": "2026-04-08" }],
+      "dev.ucp.shopping.checkout": [{ "version": "2026-04-08" }],
+      "dev.ucp.shopping.order": [{ "version": "2026-04-08" }],
+      "dev.ucp.shopping.permalink": [{ "version": "2026-04-08" }]
+    },
+    "payment_handlers": "[Stripe and Google Pay handlers, filled in from the payment provider set-up]",
+    "signing_keys": "[Public JWK keys for verifying webhooks, generated at set-up]"
+  },
+  "business": {
+    "name": "Old Money Style",
+    "legal_name": "Veebidisainer OÜ",
+    "origin": "https://oldmoney.style",
+    "privacy_policy": "https://oldmoney.style/privacy",
+    "terms": "https://oldmoney.style/terms",
+    "returns": "https://oldmoney.style/returns"
+  }
+}

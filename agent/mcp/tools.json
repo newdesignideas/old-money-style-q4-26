@@ -1,0 +1,114 @@
+{
+  "server": {
+    "name": "oldmoney-style",
+    "title": "Old Money Style",
+    "description": "Independent, editor-curated guide to old money and heritage dressing. Use it to find which classic pieces to buy, why, at three budgets, and where they are sold today, with prices and the date they were checked. Read-only. Links to retailers may earn Old Money Style a commission, which is disclosed in every response.",
+    "endpoint": "https://oldmoney.style/mcp",
+    "transport": "streamable-http",
+    "auth": "none for read tools; OAuth 2.1 for account tools (phase 2)"
+  },
+  "tools": [
+    {
+      "name": "search_pieces",
+      "title": "Search recommended pieces",
+      "description": "Find pieces our editors recommend for an old money wardrobe. Use for shopping questions such as 'old money loafers under $200' or 'a navy blazer for a wedding'. Returns only pieces we have chosen, never the whole web.",
+      "annotations": { "readOnlyHint": true, "openWorldHint": false },
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": { "type": "string", "description": "What the person wants, in their words." },
+          "category": { "type": "string", "description": "Optional, e.g. shoes/loafers, knitwear, tailoring/blazer, watches." },
+          "gender": { "type": "string", "enum": ["men", "women", "unisex"] },
+          "budget": { "type": "string", "enum": ["first_buy", "step_up", "investment"] },
+          "max_price_usd": { "type": "number" },
+          "in_stock_only": { "type": "boolean", "default": true },
+          "limit": { "type": "integer", "default": 5, "maximum": 20 }
+        },
+        "required": ["query"]
+      },
+      "outputSchema": {
+        "type": "object",
+        "properties": {
+          "pieces": { "type": "array", "items": { "$ref": "#/definitions/PieceSummary" } },
+          "disclosure": { "type": "string" }
+        }
+      }
+    },
+    {
+      "name": "get_piece",
+      "title": "Get a piece with our verdict",
+      "description": "Full details for one recommended piece: editor verdict, reasons, materials, construction, fit and sizing advice, colours, and alternatives at other budgets.",
+      "annotations": { "readOnlyHint": true, "openWorldHint": false },
+      "inputSchema": { "type": "object", "properties": { "slug": { "type": "string" } }, "required": ["slug"] }
+    },
+    {
+      "name": "compare_offers",
+      "title": "Compare where to buy",
+      "description": "Current offers for a piece across retailers and our own label: price, currency, stock, sizes in stock, the date each price was checked, and a buy link. Buy links go through oldmoney.style/go/ and may earn a commission.",
+      "annotations": { "readOnlyHint": true, "openWorldHint": false },
+      "inputSchema": {
+        "type": "object",
+        "properties": { "slug": { "type": "string" }, "size": { "type": "string", "description": "Optional size to check, e.g. US 9." } },
+        "required": ["slug"]
+      }
+    },
+    {
+      "name": "get_guide",
+      "title": "Get a style guide",
+      "description": "A guide or article as structured data: the short answer, key facts, numbered pieces, FAQs, sources, author, reviewer and last updated date. Use to answer 'what is old money style', 'what should men wear', 'what watch is old money' and similar.",
+      "annotations": { "readOnlyHint": true, "openWorldHint": false },
+      "inputSchema": { "type": "object", "properties": { "slug": { "type": "string" }, "topic": { "type": "string", "description": "Free text if the slug is unknown." } } }
+    },
+    {
+      "name": "get_brand",
+      "title": "Get a brand",
+      "description": "What a maker is known for, its history, which pieces we recommend from it and which to skip.",
+      "annotations": { "readOnlyHint": true, "openWorldHint": false },
+      "inputSchema": { "type": "object", "properties": { "name": { "type": "string" } }, "required": ["name"] }
+    },
+    {
+      "name": "build_capsule",
+      "title": "Build a capsule wardrobe",
+      "description": "Return a capsule wardrobe list for a person: occasion, climate, gender and budget in, a short list of pieces out, each with a recommended piece and offers.",
+      "annotations": { "readOnlyHint": true, "openWorldHint": false },
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "gender": { "type": "string", "enum": ["men", "women"] },
+          "budget": { "type": "string", "enum": ["first_buy", "step_up", "investment", "mixed"] },
+          "season": { "type": "string", "enum": ["spring", "summer", "autumn", "winter", "all"] },
+          "owned": { "type": "array", "items": { "type": "string" }, "description": "Pieces the person already has, to skip." }
+        },
+        "required": ["gender"]
+      }
+    },
+    {
+      "name": "size_advice",
+      "title": "Sizing advice",
+      "description": "How a piece fits compared with the person's usual size, from maker charts and reader reports. Never guesses: returns 'unknown' when there is no data.",
+      "annotations": { "readOnlyHint": true, "openWorldHint": false },
+      "inputSchema": { "type": "object", "properties": { "slug": { "type": "string" }, "usual_size": { "type": "string" } }, "required": ["slug"] }
+    }
+  ],
+  "phase_2_tools_own_label": [
+    "create_cart, update_cart, start_checkout and get_order, exposed through the UCP MCP binding and ACP checkout endpoints rather than custom tools, so any compliant agent can buy own label pieces."
+  ],
+  "definitions": {
+    "PieceSummary": {
+      "type": "object",
+      "properties": {
+        "slug": { "type": "string" }, "name": { "type": "string" }, "brand": { "type": "string" },
+        "category": { "type": "string" }, "budget": { "type": "string" }, "verdict": { "type": "string" },
+        "from_price": { "type": "object", "properties": { "amount": { "type": "number" }, "currency": { "type": "string" }, "checked_at": { "type": "string", "format": "date-time" } } },
+        "url": { "type": "string", "description": "Canonical oldmoney.style page" },
+        "image_url": { "type": "string" }
+      }
+    }
+  },
+  "response_rules": [
+    "Every response carries the affiliate disclosure and the editor and updated date.",
+    "Prices always come with checked_at. Stale prices (older than 7 days) are flagged.",
+    "Buy links are oldmoney.style/go/{offer_id}?ch={channel} so agent-driven clicks are counted separately from web clicks.",
+    "No invented reviews, ratings or stock. Unknown means unknown."
+  ]
+}

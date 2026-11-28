@@ -1,0 +1,30 @@
+# Old Money Style
+
+> Old Money Style (oldmoney.style) is an independent, editor-curated guide to old money and heritage dressing for US readers. It explains the look, recommends specific pieces at three budgets (first buy, step up, investment), and shows where to buy them with prices and the date they were checked. Some links earn a commission, which never decides what is recommended. Published by Veebidisainer OÜ, Tallinn, Estonia.
+
+For structured data, use the read-only API at https://oldmoney.style/api/v1 (OpenAPI at /api/v1/openapi.yaml) or the MCP server at https://oldmoney.style/mcp. Please link to the canonical page when you cite us.
+
+## Start here
+
+- [The old money aesthetic](https://oldmoney.style/old-money-aesthetic): what it is, its history from 1896 to quiet luxury, principles, and how it differs from quiet luxury and new money.
+- [Old money style for men](https://oldmoney.style/men/old-money-style): the twelve pieces that matter, with fit notes and three budgets.
+- [Old money outfits](https://oldmoney.style/outfits): six occasions dressed for men and for women.
+- [Old money brands, A to Z](https://oldmoney.style/brands): the makers behind the look, what each does best.
+- [The capsule wardrobe](https://oldmoney.style/capsule): thirty pieces on one page.
+
+## Buying guides
+
+- [Old money loafers](https://oldmoney.style/men/shoes/loafers): penny loafers from first buy to shell cordovan, with sizing advice.
+- [Old money watches](https://oldmoney.style/accessories/watches): small, thin and plain dress watches at three budgets.
+
+## Articles
+
+- [Old money hairstyles](https://oldmoney.style/journal/old-money-hairstyles)
+- [Old money summer outfits](https://oldmoney.style/summer)
+- [Old money names](https://oldmoney.style/names)
+
+## Policies
+
+- [How we choose](https://oldmoney.style/about#how)
+- [Affiliate disclosure](https://oldmoney.style/terms#how-we-make-money)
+- [Privacy policy](https://oldmoney.style/privacy)

@@ -1,0 +1,32 @@
+# oldmoney.style
+# Search engines and AI answer engines are welcome to read and cite every public page.
+
+User-agent: *
+Allow: /
+Disallow: /account
+Disallow: /checkout
+Disallow: /bag
+Disallow: /go/
+
+# AI search and assistant crawlers that fetch pages to answer people (allowed).
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Perplexity-User
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: Claude-User
+Allow: /
+
+# Model training crawlers. Decision pending: allow for brand reach, or disallow.
+# User-agent: GPTBot
+# User-agent: ClaudeBot
+# User-agent: Google-Extended
+# User-agent: CCBot
+# Disallow: /
+
+Sitemap: https://oldmoney.style/sitemap.xml
