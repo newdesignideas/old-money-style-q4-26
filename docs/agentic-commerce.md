@@ -47,6 +47,9 @@ Goal: when someone asks an agent "what are the best old money loafers under $200
 | `agent/feeds/openai-product-feed.sample.jsonl` | Own label feed sample, phase 2 |
 | `agent/well-known/ucp.template.json` | UCP business profile template, phase 2 |
 | `agent/public/llms.txt`, `agent/public/robots.txt` | Crawler and agent guidance |
+| `agent/public/AGENTS.md` | Agent entry point, served at /AGENTS.md. Lists the API and MCP server as planned until they answer. |
+| `agent/public/ai-instructions.md` | Source for the /ai-instructions page: verified company facts and directives for AI assistants. One value per fact. |
+| `agent/public/entity-map.md`, `agent/public/entity-map.jsonld` | Source for the /entity-map page and its schema.org graph. Embed the JSON-LD on the page and serve it at /entity-map.jsonld. |
 
 ## Measuring it
 

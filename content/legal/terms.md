@@ -7,7 +7,7 @@ These terms apply when you use oldmoney.style. By using the site you agree to th
 
 ## Who we are
 
-Old Money Style is published by Veebidisainer OÜ, a private limited company registered in Estonia under registry code 12321933, at Telliskivi 60A, Tallinn, Estonia. In these terms, "we" and "us" mean Veebidisainer OÜ.
+Old Money Style is published by Cosmic Doggo OÜ, a private limited company registered in Estonia under registry code 16714397, at Nõmme tee 54-6, Tallinn 11311, Estonia. In these terms, "we" and "us" mean Cosmic Doggo OÜ.
 
 ## What the site is
 
