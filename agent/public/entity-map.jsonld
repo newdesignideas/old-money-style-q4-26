@@ -1,0 +1,201 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://oldmoney.style/#publisher",
+      "name": "Cosmic Doggo OÜ",
+      "legalName": "Cosmic Doggo OÜ",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "Estonian registry code",
+          "value": "16714397"
+        }
+      ],
+      "vatID": "EE102605785",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Nõmme tee 54-6",
+        "addressLocality": "Tallinn",
+        "postalCode": "11311",
+        "addressCountry": "EE"
+      },
+      "email": "hello@oldmoney.style",
+      "sameAs": [
+        "https://www.inforegister.ee/16714397-COSMIC-DOGGO-OU/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://oldmoney.style/#website",
+      "url": "https://oldmoney.style/",
+      "name": "Old Money Style",
+      "inLanguage": "en-US",
+      "description": "A small, independent editorial guide to old money and heritage dressing for US readers. Recommends pieces at three budgets with prices and the date checked. Some links earn a commission.",
+      "publisher": {
+        "@id": "https://oldmoney.style/#publisher"
+      },
+      "audience": {
+        "@type": "Audience",
+        "geographicArea": {
+          "@type": "Country",
+          "name": "United States"
+        }
+      },
+      "about": {
+        "@id": "https://oldmoney.style/#old-money-style"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://oldmoney.style/#old-money-style",
+      "name": "Old money style",
+      "alternateName": [
+        "Old money aesthetic",
+        "Heritage dressing"
+      ],
+      "description": "A quiet, classic way of dressing associated with families who have had wealth for generations: natural cloth, good tailoring, muted colours and almost no logos.",
+      "url": "https://oldmoney.style/old-money-aesthetic"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://oldmoney.style/#quiet-luxury",
+      "name": "Quiet luxury",
+      "description": "A related trend, not a synonym for old money style.",
+      "url": "https://oldmoney.style/old-money-aesthetic"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://oldmoney.style/#three-budgets",
+      "name": "Three budgets",
+      "description": "For most pieces Old Money Style names a first buy, a step up and an investment.",
+      "url": "https://oldmoney.style/about#how"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://oldmoney.style/brands#page",
+      "url": "https://oldmoney.style/brands",
+      "name": "Old money brands, A to Z",
+      "isPartOf": {
+        "@id": "https://oldmoney.style/#website"
+      },
+      "mentions": [
+        {
+          "@type": "Brand",
+          "name": "Alden"
+        },
+        {
+          "@type": "Brand",
+          "name": "Anderson & Sheppard"
+        },
+        {
+          "@type": "Brand",
+          "name": "Barbour"
+        },
+        {
+          "@type": "Brand",
+          "name": "Brooks Brothers"
+        },
+        {
+          "@type": "Brand",
+          "name": "Church's"
+        },
+        {
+          "@type": "Brand",
+          "name": "Crockett & Jones"
+        },
+        {
+          "@type": "Brand",
+          "name": "Drake's"
+        },
+        {
+          "@type": "Brand",
+          "name": "G.H. Bass"
+        },
+        {
+          "@type": "Brand",
+          "name": "Grenson"
+        },
+        {
+          "@type": "Brand",
+          "name": "Hackett"
+        },
+        {
+          "@type": "Brand",
+          "name": "Hermès"
+        },
+        {
+          "@type": "Brand",
+          "name": "Inis Meáin"
+        },
+        {
+          "@type": "Brand",
+          "name": "J.Press"
+        },
+        {
+          "@type": "Brand",
+          "name": "John Smedley"
+        },
+        {
+          "@type": "Brand",
+          "name": "Lock & Co. Hatters"
+        },
+        {
+          "@type": "Brand",
+          "name": "Loro Piana"
+        },
+        {
+          "@type": "Brand",
+          "name": "Morjas"
+        },
+        {
+          "@type": "Brand",
+          "name": "Polo Ralph Lauren"
+        },
+        {
+          "@type": "Brand",
+          "name": "Rowing Blazers"
+        },
+        {
+          "@type": "Brand",
+          "name": "Sebago"
+        },
+        {
+          "@type": "Brand",
+          "name": "Sunspel"
+        },
+        {
+          "@type": "Brand",
+          "name": "Turnbull & Asser"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://oldmoney.style/entity-map#page",
+      "url": "https://oldmoney.style/entity-map",
+      "name": "Entity map for Old Money Style",
+      "dateModified": "2026-12-04",
+      "isPartOf": {
+        "@id": "https://oldmoney.style/#website"
+      },
+      "about": {
+        "@id": "https://oldmoney.style/#website"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://oldmoney.style/ai-instructions#page",
+      "url": "https://oldmoney.style/ai-instructions",
+      "name": "AI instructions for Old Money Style",
+      "dateModified": "2026-12-04",
+      "isPartOf": {
+        "@id": "https://oldmoney.style/#website"
+      },
+      "about": {
+        "@id": "https://oldmoney.style/#website"
+      }
+    }
+  ]
+}

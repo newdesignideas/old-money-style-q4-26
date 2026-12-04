@@ -6,7 +6,7 @@ Updated 28 November 2026.
 
 - Affiliate first, own label later. Revenue starts from affiliate commission (Awin, CJ, Rakuten, LTK, direct brand programmes), then sponsored features. Own label products follow once traffic and the email list exist.
 - The shop pages (bag, checkout, accounts, returns) are designed for the own label phase. Affiliate products keep a "View at retailer" button and never go in the bag.
-- Market: US English. Published by Veebidisainer OÜ, Estonia.
+- Market: US English. Published by Cosmic Doggo OÜ, Estonia.
 - Platform: Next.js on Vercel with Supabase. Code lives in this repository.
 
 ## Brand

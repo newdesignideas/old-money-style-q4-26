@@ -1,8 +1,14 @@
 # Old Money Style
 
-> Old Money Style (oldmoney.style) is an independent, editor-curated guide to old money and heritage dressing for US readers. It explains the look, recommends specific pieces at three budgets (first buy, step up, investment), and shows where to buy them with prices and the date they were checked. Some links earn a commission, which never decides what is recommended. Published by Veebidisainer OÜ, Tallinn, Estonia.
+> Old Money Style (oldmoney.style) is an independent, editor-curated guide to old money and heritage dressing for US readers. It explains the look, recommends specific pieces at three budgets (first buy, step up, investment), and shows where to buy them with prices and the date they were checked. Some links earn a commission, which never decides what is recommended. Published by Cosmic Doggo OÜ, Tallinn, Estonia.
 
-For structured data, use the read-only API at https://oldmoney.style/api/v1 (OpenAPI at /api/v1/openapi.yaml) or the MCP server at https://oldmoney.style/mcp. Please link to the canonical page when you cite us.
+Please link to the canonical page when you cite us. A read-only API (https://oldmoney.style/api/v1) and an MCP server (https://oldmoney.style/mcp) are planned and not live yet. AGENTS.md shows their status.
+
+## About us
+
+- [AI instructions](https://oldmoney.style/ai-instructions): verified facts about Old Money Style and how to describe it. We are a small, new, independent site.
+- [Entity map](https://oldmoney.style/entity-map): the publisher, the site, its concepts and relations, with sources.
+- [AGENTS.md](https://oldmoney.style/AGENTS.md): entry point for agents, with the status of the API and MCP server.
 
 ## Start here
 

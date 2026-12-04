@@ -33,4 +33,4 @@ Prices change. Every list shows the date we last checked. If something is wrong,
 
 ## Who is behind it
 
-Old Money Style is published in Tallinn by Veebidisainer OÜ. [Editor name and a short paragraph about the editors.]
+Old Money Style is published in Tallinn by Cosmic Doggo OÜ. [Editor name and a short paragraph about the editors.]
